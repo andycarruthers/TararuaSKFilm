@@ -4,9 +4,13 @@ Static site to sell *Tararua S-K: 60 Years in the Making* directly, replacing th
 page. No backend, no build step — just HTML/CSS deployed as-is, with a [Stripe Payment
 Link](https://buy.stripe.com/14A9AV0QK8hsfGK13i3Ru01) handling checkout.
 
+Traffic is expected to land here *from* [tararuask.com](https://tararuask.com) (which already has
+the trailer, synopsis, and awards), so this page is deliberately minimal: title, price, and the
+buy button. A small link back to tararuask.com covers anyone who lands here directly.
+
 ## Files
 
-- `index.html` — the sales page (trailer, synopsis, awards, buy button)
+- `index.html` — the buy page (title, price, buy button)
 - `thank-you.html` — shown after a successful purchase, links to the film
 - `styles.css` — shared styling
 - `netlify.toml` — deploy config (no build command needed, publishes the repo root as-is)
@@ -40,14 +44,12 @@ payment. To send them to `thank-you.html` on this site instead:
 
 - **Price**: shown in two places — `index.html`'s `.buy-price` text (`$9`) and the Stripe Payment
   Link itself. If you change the price in Stripe, update the text in `index.html` to match.
-- **Trailer**: currently embeds the YouTube trailer (`GeQrNlJ0e5s`). Swap the video ID in the
-  `<iframe src>` in `index.html` if you replace it.
+- **Back-link**: `index.html` links to `tararuask.com` for visitors who land here without having
+  seen the trailer/synopsis there first. Update or remove it if that changes.
 - **Delivery link**: `thank-you.html` currently links to a Google Drive file. Swap this for
   whatever hosting you use to serve the film to buyers (Drive works for casual delivery, but a
   dedicated video host — e.g. private Vimeo, Bunny.net — gives buyers a proper watch page and
   keeps the file harder to redistribute).
-- **Poster/cover image**: none is used yet — the YouTube trailer thumbnail serves as the hero
-  visual. Drop a key-art image into the repo and swap it in if you'd prefer a static poster.
 
 ## Local preview
 
