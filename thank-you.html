@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-nz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank You — Tararua S-K</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="hero hero-short">
+    <div class="hero-inner">
+      <p class="eyebrow">Order Confirmed</p>
+      <h1>Thank You<span class="hero-sub">Your film is ready to watch</span></h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="buy-section">
+      <p class="buy-copy">
+        Thanks for purchasing <em>Tararua S-K: 60 Years in the Making</em>. Click below to watch
+        the film now.
+      </p>
+      <a
+        href="https://drive.google.com/file/d/1hqi-t-x9ZLy7EVVtZfdSrl10NAchb0av/view?usp=drivesdk"
+        class="btn btn-primary btn-large"
+      >
+        Watch the Film
+      </a>
+      <p class="buy-note">
+        Trouble accessing the film, or didn't receive this page after checkout? Email us and
+        we'll sort it out right away.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Tararua S-K Film. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
