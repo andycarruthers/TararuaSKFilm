@@ -1,0 +1,97 @@
+:root {
+  --bg: #000;
+  --ink: #fff;
+  --ink-dim: #b7b7b7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+.hero {
+  padding: 4.5rem 1.5rem 3.5rem;
+  text-align: center;
+}
+
+.hero-inner { max-width: 720px; margin: 0 auto; }
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+}
+
+h1 {
+  font-family: 'Anton', 'Arial Black', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  font-size: clamp(3rem, 10vw, 5.5rem);
+  margin: 0;
+  line-height: 1;
+}
+
+.hero-sub {
+  display: block;
+  text-transform: uppercase;
+  font-size: clamp(1rem, 2.5vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-top: 0.75rem;
+  color: var(--ink-dim);
+}
+
+.buy-section {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+  text-align: center;
+}
+
+.buy-copy {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.buy-copy em { font-style: normal; font-weight: 700; }
+
+.btn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: var(--ink);
+  color: #000;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  border-radius: 0;
+  border: 2px solid var(--ink);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.btn:hover { background: transparent; color: var(--ink); }
+
+.buy-note {
+  color: var(--ink-dim);
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+.buy-note a { color: var(--ink); }
+
+.site-footer {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  color: var(--ink-dim);
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.site-footer a { color: var(--ink); text-decoration: none; }
